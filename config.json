@@ -3,7 +3,7 @@
   "secondsPerImage": 30,
   "fadeMs": 1000,
   "shuffle": true,
-  "postersDir": "/home/pi/posterframe/posters",
+  "postersDir": "./posters/default",
   "driveSync": {
     "enabled": false,
     "credentialsPath": "credentials.json",
