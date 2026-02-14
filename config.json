@@ -1,0 +1,14 @@
+{
+  "category": "default",
+  "secondsPerImage": 30,
+  "fadeMs": 1000,
+  "shuffle": true,
+  "postersDir": "/home/pi/posterframe/posters",
+  "driveSync": {
+    "enabled": false,
+    "credentialsPath": "credentials.json",
+    "folderId": "",
+    "intervalMinutes": 60
+  },
+  "port": 3000
+}
